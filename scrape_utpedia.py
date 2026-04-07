@@ -392,7 +392,7 @@ def main():
     parser.add_argument("--output",     default=OUTPUT_DIR)
     parser.add_argument("--failed",     default=FAILED_JSON)
     parser.add_argument("--user",       default="lu_22012138@utp.edu.my")
-    parser.add_argument("--password",   default="@#Kuroiro04063")
+    parser.add_argument("--password",   default="")
     args = parser.parse_args()
 
     global UTPEDIA_USERNAME, UTPEDIA_PASSWORD
