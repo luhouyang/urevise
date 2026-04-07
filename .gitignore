@@ -1,5 +1,10 @@
 .vscode
 downloaded_papers
+data
+segment_cache
 *.zip
 *.json
 *.pdf
+*.log
+archive
+.env
